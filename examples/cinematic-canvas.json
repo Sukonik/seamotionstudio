@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "0.1-draft",
+  "project": {
+    "name": "Cinematic Storm Loop — demo",
+    "revision": 1,
+    "description": "Example using an authorized image; replace the placeholder with your own source."
+  },
+  "sources": [
+    {
+      "path": "assets/authorized-demo-art.png",
+      "type": "image",
+      "ownership": "user-provided or licensed; confirm before use",
+      "placeholder": true
+    }
+  ],
+  "target": {
+    "platform": "spotify-canvas",
+    "width": 576,
+    "height": 1024,
+    "aspectRatio": "9:16",
+    "durationSeconds": 7,
+    "fps": 30,
+    "audio": "none",
+    "codec": "h264",
+    "container": "mp4",
+    "loop": true,
+    "specReviewRequired": true
+  },
+  "master": {
+    "enabled": true,
+    "width": 2160,
+    "height": 3840,
+    "detail": "native if supported, otherwise disclose upscaling"
+  },
+  "creative": {
+    "style": "cinematic monochrome noir",
+    "heroAction": "right-facing vehicle drives forward at speed",
+    "camera": "parallel tracking shot",
+    "motionLayers": [
+      {
+        "subject": "vehicle",
+        "direction": "forward, toward screen right"
+      },
+      {
+        "subject": "visible wheels",
+        "direction": "clockwise projected rotation with shutter blur"
+      },
+      {
+        "subject": "near roadway and guardrail",
+        "direction": "rearward relative to vehicle"
+      },
+      {
+        "subject": "rain",
+        "direction": "down and rearward; contact on glass and asphalt"
+      },
+      {
+        "subject": "lightning",
+        "direction": "distant sky, localized illumination"
+      }
+    ],
+    "constraints": [
+      "preserve source identity",
+      "no global reversal",
+      "no rapid strobing",
+      "stable title if present",
+      "seamless periodic motion"
+    ]
+  },
+  "render": {
+    "preferredRoute": "auto-capability-check",
+    "previewFirst": true,
+    "externalTransfer": false,
+    "paidGeneration": false
+  },
+  "qa": {
+    "decodeAllFrames": true,
+    "checkSeam": true,
+    "contactSheetFrames": 8,
+    "checkPhysicalDirection": true,
+    "platformUploadTested": false
+  }
+}
