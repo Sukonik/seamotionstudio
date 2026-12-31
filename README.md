@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌊 SeaMotionStudio
+# 🌊 SeaMotionStudio 🎬
 
 ### From imagination to motion.
 
