@@ -1,0 +1,19 @@
+# Private creative inputs, outputs, secrets and build artifacts
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.cache/
+renders/
+out/
+qa-output/
+assets/source/
+assets/private/
+project-local/
+*.mp4
+*.mov
+*.wav
+*.blend1
+__pycache__/
+.DS_Store
